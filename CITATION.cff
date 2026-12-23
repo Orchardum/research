@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite this software for the calculations and the accompanying manuscript for the scientific claims."
+type: software
+title: "rsi-eval"
+authors:
+  - family-names: "Xu"
+    given-names: "William"
+    affiliation: "Orchardum"
+repository-code: "https://github.com/Orchardum/rsi-eval"
+license: MIT
+abstract: "Computational companion to Can a Discovery Improve the Next Improver? It reconstructs paired teaching outcomes, matching bounds, and finite inquiry calculations. The numerical data have a separate CC BY 4.0 license."
