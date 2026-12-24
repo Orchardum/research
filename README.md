@@ -6,6 +6,10 @@ William Xu · Orchardum · December 24, 2026
 
 This package accompanies Section 9, Tables 10 and 11 and Figure 8 of the 37-page research edition. It includes the prospective protocol in its original archive, the experimental code, generated records, two table bodies and the coverage figure. The manuscript and third-party benchmark inputs are distributed separately. The earlier archive and program-induction studies have separate materials. No test in this package used a new language model response. No paid API, credentials or network connection are needed for the primary replay.
 
+### Code license
+
+The original Python and C++ code is available under the [MIT License](LICENSE). The license excludes the paper, protocol text, data, results, figures and third-party materials. The [font license](src/fonts/OFL.txt) applies separately.
+
 ### Read the result
 
 The nine primary frontier signs and eight of nine realized signs agreed with their development forecasts. Only one frontier sign and two realized signs transferred to a second puzzle collection. The original 12 decisions comprise three gains, four screens below target and five open results. S2 is borderline. Gains use equal reservation limits. Both successful Sudoku policies used more placements than direct Medium. D1 lost to the nearest-centroid classifier on its own. These routes share data. A predictor that assigns policy wins only to equal-effort retries also matches all nine primary policy signs in hindsight. The stronger evidence for a costly-verification tradeoff is the digit triplet with a hypothetical perfect check. Neither triplet is a direct evaluation of a learned verifier.
