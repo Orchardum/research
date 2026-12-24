@@ -1,0 +1,438 @@
+{
+  "overlap": {
+    "affected": 66,
+    "batches": [
+      8,
+      32,
+      43,
+      114
+    ],
+    "mask_pairs": [
+      {
+        "block": 32,
+        "distance": 6,
+        "identical": false,
+        "role": "test",
+        "s17_id": 328,
+        "top_id": 290
+      },
+      {
+        "block": 32,
+        "distance": 6,
+        "identical": false,
+        "role": "test",
+        "s17_id": 336,
+        "top_id": 290
+      },
+      {
+        "block": 43,
+        "distance": 0,
+        "identical": true,
+        "role": "test",
+        "s17_id": 964,
+        "top_id": 1249
+      },
+      {
+        "block": 32,
+        "distance": 6,
+        "identical": false,
+        "role": "test",
+        "s17_id": 1059,
+        "top_id": 290
+      },
+      {
+        "block": 32,
+        "distance": 0,
+        "identical": false,
+        "role": "test",
+        "s17_id": 1118,
+        "top_id": 290
+      },
+      {
+        "block": 8,
+        "distance": 0,
+        "identical": true,
+        "role": "dev",
+        "s17_id": 1131,
+        "top_id": 335
+      },
+      {
+        "block": 114,
+        "distance": 5,
+        "identical": false,
+        "role": "test",
+        "s17_id": 1135,
+        "top_id": 128
+      },
+      {
+        "block": 32,
+        "distance": 0,
+        "identical": true,
+        "role": "test",
+        "s17_id": 1182,
+        "top_id": 290
+      }
+    ],
+    "zero_based": true
+  },
+  "routes": {
+    "early-1": {
+      "batches": 59,
+      "fixed_price_bound": 0.03696361940298507,
+      "free": 0.03911082492115316,
+      "frontier": 0.03696110338375089,
+      "mean": {
+        "bill": 1492.673773987207,
+        "calls": 0.6228344882729211,
+        "damage": 0.0,
+        "direct": 0.5614005863539445,
+        "policy": 0.5775419776119403,
+        "repairs": 0.3660047974413646,
+        "upbill": 1479.590618336887,
+        "upfront": 0.5558535447761194
+      },
+      "policy_minus_direct": 0.01614139125799574,
+      "policy_minus_upfront": 0.021688432835820892,
+      "raw": {
+        "bill": 89608192,
+        "calls": 37390,
+        "damage": 0,
+        "direct": 33702,
+        "policy": 34671,
+        "repairs": 21972,
+        "upbill": 88822784,
+        "upfront": 33369
+      }
+    },
+    "early-2": {
+      "batches": 59,
+      "fixed_price_bound": -0.025592080057302773,
+      "free": -0.017901650369802773,
+      "frontier": -0.025592080057302773,
+      "mean": {
+        "bill": 1492.315565031983,
+        "calls": 0.31130063965884863,
+        "damage": 0.0,
+        "direct": 0.5614005863539445,
+        "policy": 0.501849013859275,
+        "repairs": 0.29031183368869934,
+        "upbill": 1500.8784648187634,
+        "upfront": 0.5670975479744137
+      },
+      "policy_minus_direct": -0.05955157249466947,
+      "policy_minus_upfront": -0.06524853411513865,
+      "raw": {
+        "bill": 89586688,
+        "calls": 18688,
+        "damage": 0,
+        "direct": 33702,
+        "policy": 30127,
+        "repairs": 17428,
+        "upbill": 90100736,
+        "upfront": 34044
+      }
+    },
+    "early-4": {
+      "batches": 59,
+      "fixed_price_bound": -0.1877193274697939,
+      "free": -0.1838130774697939,
+      "frontier": -0.1877193274697939,
+      "mean": {
+        "bill": 1302.362473347548,
+        "calls": 0.12473347547974413,
+        "damage": 0.0,
+        "direct": 0.5614005863539445,
+        "policy": 0.3361707089552239,
+        "repairs": 0.12463352878464819,
+        "upbill": 1487.232409381663,
+        "upfront": 0.5557702558635395
+      },
+      "policy_minus_direct": -0.22522987739872063,
+      "policy_minus_upfront": -0.21959954690831557,
+      "raw": {
+        "bill": 78183424,
+        "calls": 7488,
+        "damage": 0,
+        "direct": 33702,
+        "policy": 20181,
+        "repairs": 7482,
+        "upbill": 89281536,
+        "upfront": 33364
+      }
+    },
+    "external-1": {
+      "batches": 124,
+      "fixed_price_bound": 0.05030012130737305,
+      "free": 0.02977629502614339,
+      "frontier": 0.02928801377614339,
+      "mean": {
+        "bill": 1502.73828125,
+        "calls": 0.6293869018554688,
+        "damage": 0.0,
+        "direct": 0.17894744873046875,
+        "policy": 0.17623138427734375,
+        "repairs": 0.10971832275390625,
+        "upbill": 1482.0,
+        "upfront": 0.17533111572265625
+      },
+      "policy_minus_direct": -0.002716064453125,
+      "policy_minus_upfront": 0.0009002685546875,
+      "raw": {
+        "bill": 196966912,
+        "calls": 82495,
+        "damage": 0,
+        "direct": 23455,
+        "policy": 23099,
+        "repairs": 14381,
+        "upbill": 194248704,
+        "upfront": 22981
+      }
+    },
+    "external-2": {
+      "batches": 124,
+      "fixed_price_bound": 0.2108004093170166,
+      "free": 0.0827647050221761,
+      "frontier": 0.0808107058207194,
+      "mean": {
+        "bill": 1475.0,
+        "calls": 0.3056640625,
+        "damage": 0.0,
+        "direct": 0.17894744873046875,
+        "policy": 0.172393798828125,
+        "repairs": 0.1058807373046875,
+        "upbill": 1513.0,
+        "upfront": 0.17742919921875
+      },
+      "policy_minus_direct": -0.00655364990234375,
+      "policy_minus_upfront": -0.005035400390625,
+      "raw": {
+        "bill": 193331200,
+        "calls": 40064,
+        "damage": 0,
+        "direct": 23455,
+        "policy": 22596,
+        "repairs": 13878,
+        "upbill": 198311936,
+        "upfront": 23256
+      }
+    },
+    "external-4": {
+      "batches": 124,
+      "fixed_price_bound": 0.052668253580729164,
+      "free": 0.05351980527242025,
+      "frontier": 0.050044894218444824,
+      "mean": {
+        "bill": 1295.0,
+        "calls": 0.12353515625,
+        "damage": 0.0,
+        "direct": 0.17894744873046875,
+        "policy": 0.13042449951171875,
+        "repairs": 0.06391143798828125,
+        "upbill": 1508.0,
+        "upfront": 0.17359161376953125
+      },
+      "policy_minus_direct": -0.04852294921875,
+      "policy_minus_upfront": -0.0431671142578125,
+      "raw": {
+        "bill": 169738240,
+        "calls": 16192,
+        "damage": 0,
+        "direct": 23455,
+        "policy": 17095,
+        "repairs": 8377,
+        "upbill": 197656576,
+        "upfront": 22753
+      }
+    },
+    "image-1": {
+      "batches": 50,
+      "coverage": {
+        "deltas": [
+          -0.009788029925187033,
+          0.02075355130240804,
+          -0.033750645359258105
+        ],
+        "feasible": [
+          0.1758315774144075,
+          0.9075413740685288
+        ]
+      },
+      "fixed_price_bound": 0.07062756926044264,
+      "free": 0.07062756926044264,
+      "frontier": 0.07062756926044264,
+      "mean": {
+        "bill": 34.37125935162095,
+        "calls": 0.3342814837905237,
+        "damage": 0.012975374064837905,
+        "direct": 0.829469295511222,
+        "policy": 0.8597841334164589,
+        "repairs": 0.23585567331670823,
+        "upbill": 39.12967581047381,
+        "upfront": 0.8277158665835411
+      },
+      "policy_minus_direct": 0.030314837905236924,
+      "policy_minus_upfront": 0.03206826683291775,
+      "raw": {
+        "bill": 1764208,
+        "calls": 17158,
+        "damage": 666,
+        "direct": 42575,
+        "policy": 44131,
+        "repairs": 12106,
+        "upbill": 2008448,
+        "upfront": 42485
+      }
+    },
+    "image-2": {
+      "batches": 50,
+      "fixed_price_bound": 0.029606160380299253,
+      "free": 0.10057680505766833,
+      "frontier": 0.02953961531717581,
+      "mean": {
+        "bill": 35.78802992518703,
+        "calls": 0.1848503740648379,
+        "damage": 0.003954956359102244,
+        "direct": 0.829469295511222,
+        "policy": 0.784678927680798,
+        "repairs": 0.15173004987531172,
+        "upbill": 39.61596009975062,
+        "upfront": 0.8296056733167082
+      },
+      "policy_minus_direct": -0.044790367830423894,
+      "policy_minus_upfront": -0.04492674563591015,
+      "raw": {
+        "bill": 1836928,
+        "calls": 9488,
+        "damage": 203,
+        "direct": 42575,
+        "policy": 40276,
+        "repairs": 7788,
+        "upbill": 2033408,
+        "upfront": 42582
+      }
+    },
+    "image-4": {
+      "batches": 50,
+      "fixed_price_bound": -0.07549096009975062,
+      "free": -0.0077047371804862845,
+      "frontier": -0.07549096009975062,
+      "mean": {
+        "bill": 31.16209476309227,
+        "calls": 0.06351309226932668,
+        "damage": 0.00037016832917705734,
+        "direct": 0.829469295511222,
+        "policy": 0.6938707917705735,
+        "repairs": 0.057337125935162096,
+        "upbill": 39.12967581047381,
+        "upfront": 0.8272482855361596
+      },
+      "policy_minus_direct": -0.1355985037406484,
+      "policy_minus_upfront": -0.13337749376558605,
+      "raw": {
+        "bill": 1599488,
+        "calls": 3260,
+        "damage": 19,
+        "direct": 42575,
+        "policy": 35615,
+        "repairs": 2943,
+        "upbill": 2008448,
+        "upfront": 42461
+      }
+    },
+    "late-1": {
+      "batches": 59,
+      "fixed_price_bound": 0.03100664020855544,
+      "free": 0.03100664020855544,
+      "frontier": 0.03100664020855544,
+      "mean": {
+        "bill": 3382.226012793177,
+        "calls": 0.31987939765458423,
+        "damage": 0.0,
+        "direct": 0.8255263859275054,
+        "policy": 0.8533781982942431,
+        "repairs": 0.18966551172707888,
+        "upbill": 3975.181236673774,
+        "upfront": 0.8209788113006397
+      },
+      "policy_minus_direct": 0.027851812366737727,
+      "policy_minus_upfront": 0.03239938699360345,
+      "raw": {
+        "bill": 203041792,
+        "calls": 19203,
+        "damage": 0,
+        "direct": 49558,
+        "policy": 51230,
+        "repairs": 11386,
+        "upbill": 238638080,
+        "upfront": 49285
+      }
+    },
+    "late-2": {
+      "batches": 59,
+      "coverage": {
+        "deltas": [
+          -0.020402725317330755,
+          0.006873079149453625,
+          -0.004312283448827292
+        ],
+        "feasible": [
+          0.45934533747389555,
+          0.9493716466957477
+        ]
+      },
+      "fixed_price_bound": 0.06596569720107609,
+      "free": 0.0644658786147388,
+      "frontier": 0.06309727260044642,
+      "mean": {
+        "bill": 3573.8848614072494,
+        "calls": 0.18333555437100213,
+        "damage": 0.0,
+        "direct": 0.8255263859275054,
+        "policy": 0.824243736673774,
+        "repairs": 0.1605310501066098,
+        "upbill": 3975.181236673774,
+        "upfront": 0.8211620469083155
+      },
+      "policy_minus_direct": -0.0012826492537313383,
+      "policy_minus_upfront": 0.0030816897654585285,
+      "raw": {
+        "bill": 214547456,
+        "calls": 11006,
+        "damage": 0,
+        "direct": 49558,
+        "policy": 49481,
+        "repairs": 9637,
+        "upbill": 238638080,
+        "upfront": 49296
+      }
+    },
+    "late-4": {
+      "batches": 59,
+      "fixed_price_bound": -0.041909939698827295,
+      "free": -0.040445095948827295,
+      "frontier": -0.041909939698827295,
+      "mean": {
+        "bill": 3118.652452025586,
+        "calls": 0.0638825959488273,
+        "damage": 0.0,
+        "direct": 0.8255263859275054,
+        "policy": 0.7268123667377399,
+        "repairs": 0.0630996801705757,
+        "upbill": 3975.181236673774,
+        "upfront": 0.8212120202558635
+      },
+      "policy_minus_direct": -0.09871401918976552,
+      "policy_minus_upfront": -0.09439965351812363,
+      "raw": {
+        "bill": 187218944,
+        "calls": 3835,
+        "damage": 0,
+        "direct": 49558,
+        "policy": 43632,
+        "repairs": 3788,
+        "upbill": 238638080,
+        "upfront": 49299
+      }
+    }
+  }
+}

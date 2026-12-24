@@ -1,0 +1,336 @@
+{
+  "bootstrap": "20,000 paired draws of whole scheduling batches. Counts stay paired. Ratio of sums. Percentile intervals.",
+  "design": "Exploratory post-lock analyses, no multiplicity adjustment.",
+  "overlap_test_rows": [
+    328,
+    336,
+    964,
+    1059,
+    1118,
+    1131,
+    1135,
+    1182
+  ],
+  "screened_transfer": {
+    "external-1": {
+      "N": 1982,
+      "blocks": 120,
+      "frontier": 0.02904616483245037,
+      "frontier_block95": [
+        0.026331342785073264,
+        0.031729321641870534
+      ],
+      "means": {
+        "bill": 1502.3814328960646,
+        "calls": 0.6291545787083754,
+        "damage": 0.0,
+        "direct": 0.17603746215943492,
+        "policy": 0.17375126135216953,
+        "repairs": 0.10829496720484359,
+        "upbill": 1482.0020181634713,
+        "upfront": 0.1723401236125126
+      },
+      "medium_bill": 1536,
+      "removed_N": 66,
+      "removed_blocks": [
+        8,
+        32,
+        43,
+        114
+      ],
+      "vs_medium": {
+        "block95": [
+          -0.006175320042456268,
+          0.0015332647824164158
+        ],
+        "estimate": -0.0022862008072653886
+      },
+      "vs_upfront": {
+        "block95": [
+          -0.0023953907787332587,
+          0.005137647173410063
+        ],
+        "estimate": 0.0014111377396569121
+      }
+    },
+    "external-2": {
+      "N": 1982,
+      "blocks": 120,
+      "frontier": 0.08064014936511939,
+      "frontier_block95": [
+        0.07566855554988522,
+        0.08569124933210724
+      ],
+      "means": {
+        "bill": 1475.2694248234106,
+        "calls": 0.3057517658930373,
+        "damage": 0.0,
+        "direct": 0.17603746215943492,
+        "policy": 0.16937594601412714,
+        "repairs": 0.10391965186680122,
+        "upbill": 1513.0010090817357,
+        "upfront": 0.17437405398587286
+      },
+      "medium_bill": 1536,
+      "removed_N": 66,
+      "removed_blocks": [
+        8,
+        32,
+        43,
+        114
+      ],
+      "vs_medium": {
+        "block95": [
+          -0.01342218814408799,
+          -0.00015092206286338868
+        ],
+        "estimate": -0.00666151614530777
+      },
+      "vs_upfront": {
+        "block95": [
+          -0.01107726326820476,
+          0.0010066187411511465
+        ],
+        "estimate": -0.004998107971745712
+      }
+    },
+    "external-4": {
+      "N": 1982,
+      "blocks": 120,
+      "frontier": 0.05136667836045239,
+      "frontier_block95": [
+        0.04535688193743186,
+        0.05665036392324671
+      ],
+      "means": {
+        "bill": 1295.4752774974772,
+        "calls": 0.1236125126135217,
+        "damage": 0.0,
+        "direct": 0.17603746215943492,
+        "policy": 0.1288313572149344,
+        "repairs": 0.06337506306760847,
+        "upbill": 1507.8345105953583,
+        "upfront": 0.17133892532795156
+      },
+      "medium_bill": 1536,
+      "removed_N": 66,
+      "removed_blocks": [
+        8,
+        32,
+        43,
+        114
+      ],
+      "vs_medium": {
+        "block95": [
+          -0.05431140327812795,
+          -0.04035195319884648
+        ],
+        "estimate": -0.047206104944500504
+      },
+      "vs_upfront": {
+        "block95": [
+          -0.04885595124842554,
+          -0.03647908680546428
+        ],
+        "estimate": -0.042507568113017154
+      }
+    }
+  },
+  "transfer_screen": "Drop whole batches of any mask within Hamming distance six of a Top1465 mask. Retain all other assignments and scores.",
+  "uniform": {
+    "early-1": {
+      "N": 938,
+      "actual": 0.5775419776119403,
+      "actual_minus_uniform": 0.04887262742548747,
+      "batch_columns": 3776,
+      "blocks": 59,
+      "common_bill": 1492.673773987207,
+      "common_total_calls": 37390,
+      "direct": 0.5614005863539445,
+      "nontrivial_allocations": 3374,
+      "paired_block95": [
+        0.04501109226936731,
+        0.052759325837578495
+      ],
+      "uniform": 0.5286693501864528
+    },
+    "early-2": {
+      "N": 938,
+      "actual": 0.501849013859275,
+      "actual_minus_uniform": 0.06379882758375505,
+      "batch_columns": 3776,
+      "blocks": 59,
+      "common_bill": 1492.315565031983,
+      "common_total_calls": 18688,
+      "direct": 0.5614005863539445,
+      "nontrivial_allocations": 3776,
+      "paired_block95": [
+        0.056304778510384096,
+        0.07142690255000747
+      ],
+      "uniform": 0.43805018627552
+    },
+    "early-4": {
+      "N": 938,
+      "actual": 0.3361707089552239,
+      "actual_minus_uniform": 0.018542024834061234,
+      "batch_columns": 3776,
+      "blocks": 59,
+      "common_bill": 1302.362473347548,
+      "common_total_calls": 7488,
+      "direct": 0.5614005863539445,
+      "nontrivial_allocations": 3776,
+      "paired_block95": [
+        0.015683494348219078,
+        0.02157302963577364
+      ],
+      "uniform": 0.31762868412116263
+    },
+    "external-1": {
+      "N": 2048,
+      "actual": 0.17623138427734375,
+      "actual_minus_uniform": 0.01130459641259736,
+      "batch_columns": 7936,
+      "blocks": 124,
+      "common_bill": 1502.73828125,
+      "common_total_calls": 82495,
+      "direct": 0.17894744873046875,
+      "nontrivial_allocations": 7924,
+      "paired_block95": [
+        0.00801793756521957,
+        0.014585144714343797
+      ],
+      "uniform": 0.16492678786474638
+    },
+    "external-2": {
+      "N": 2048,
+      "actual": 0.172393798828125,
+      "actual_minus_uniform": 0.022882741448365076,
+      "batch_columns": 7936,
+      "blocks": 124,
+      "common_bill": 1475.0,
+      "common_total_calls": 40064,
+      "direct": 0.17894744873046875,
+      "nontrivial_allocations": 7936,
+      "paired_block95": [
+        0.016903336501422707,
+        0.0289253482502397
+      ],
+      "uniform": 0.14951105737975992
+    },
+    "external-4": {
+      "N": 2048,
+      "actual": 0.13042449951171875,
+      "actual_minus_uniform": 0.013648789365598827,
+      "batch_columns": 7936,
+      "blocks": 124,
+      "common_bill": 1295.0,
+      "common_total_calls": 16192,
+      "direct": 0.17894744873046875,
+      "nontrivial_allocations": 7936,
+      "paired_block95": [
+        0.008788760660900036,
+        0.018516456033497275
+      ],
+      "uniform": 0.11677571014611993
+    },
+    "image-1": {
+      "N": 802,
+      "actual": 0.8597841334164589,
+      "actual_minus_uniform": 0.0016174889874430098,
+      "batch_columns": 3200,
+      "blocks": 50,
+      "common_bill": 34.37125935162095,
+      "common_total_calls": 17158,
+      "direct": 0.829469295511222,
+      "nontrivial_allocations": 494,
+      "paired_block95": [
+        0.0007696525179205802,
+        0.002547679442406158
+      ],
+      "uniform": 0.8581666444290158
+    },
+    "image-2": {
+      "N": 802,
+      "actual": 0.784678927680798,
+      "actual_minus_uniform": 0.010757789700082407,
+      "batch_columns": 3200,
+      "blocks": 50,
+      "common_bill": 35.78802992518703,
+      "common_total_calls": 9488,
+      "direct": 0.829469295511222,
+      "nontrivial_allocations": 2798,
+      "paired_block95": [
+        0.007605267220301609,
+        0.013962479704629462
+      ],
+      "uniform": 0.7739211379807156
+    },
+    "image-4": {
+      "N": 802,
+      "actual": 0.6938707917705735,
+      "actual_minus_uniform": 0.005528665147196945,
+      "batch_columns": 3200,
+      "blocks": 50,
+      "common_bill": 31.16209476309227,
+      "common_total_calls": 3260,
+      "direct": 0.829469295511222,
+      "nontrivial_allocations": 3166,
+      "paired_block95": [
+        0.003594993417033357,
+        0.007292315381954558
+      ],
+      "uniform": 0.6883421266233766
+    },
+    "late-1": {
+      "N": 938,
+      "actual": 0.8533781982942431,
+      "actual_minus_uniform": 0.0038135203830166496,
+      "batch_columns": 3776,
+      "blocks": 59,
+      "common_bill": 3382.226012793177,
+      "common_total_calls": 19203,
+      "direct": 0.8255263859275054,
+      "nontrivial_allocations": 573,
+      "paired_block95": [
+        0.0024554758419731825,
+        0.005332714387963555
+      ],
+      "uniform": 0.8495646779112265
+    },
+    "late-2": {
+      "N": 938,
+      "actual": 0.824243736673774,
+      "actual_minus_uniform": 0.02413710994717792,
+      "batch_columns": 3776,
+      "blocks": 59,
+      "common_bill": 3573.8848614072494,
+      "common_total_calls": 11006,
+      "direct": 0.8255263859275054,
+      "nontrivial_allocations": 3076,
+      "paired_block95": [
+        0.02042434044730429,
+        0.027813722702916512
+      ],
+      "uniform": 0.800106626726596
+    },
+    "late-4": {
+      "N": 938,
+      "actual": 0.7268123667377399,
+      "actual_minus_uniform": 0.0082100613050773,
+      "batch_columns": 3776,
+      "blocks": 59,
+      "common_bill": 3118.652452025586,
+      "common_total_calls": 3835,
+      "direct": 0.8255263859275054,
+      "nontrivial_allocations": 3652,
+      "paired_block95": [
+        0.006542738131804388,
+        0.009931666209472187
+      ],
+      "uniform": 0.7186023054326626
+    }
+  },
+  "uniform_rule": "Same retries in each batch and replicate. Draw uniformly without replacement from all observed alarms. Exact conditional expectation.",
+  "units": "Per task. Multiply success differences by 100 for percentage points. Bills are reserved work units."
+}

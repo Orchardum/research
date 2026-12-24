@@ -1,0 +1,43 @@
+{
+  "centroid": {
+    "correct": 716,
+    "n": 802,
+    "rate": 0.8927680798004988
+  },
+  "early-1": {
+    "placements_adaptive": 1123.3952725213219,
+    "placements_direct": 1072.4289878731342
+  },
+  "early-2": {
+    "placements_adaptive": 834.9903051705757,
+    "placements_direct": 1072.4289878731342
+  },
+  "early-4": {
+    "placements_adaptive": 600.9889392324094,
+    "placements_direct": 1072.4289878731342
+  },
+  "external-1": {
+    "placements_adaptive": 1376.8850326538086,
+    "placements_direct": 1391.0445861816406
+  },
+  "external-2": {
+    "placements_adaptive": 1251.0770797729492,
+    "placements_direct": 1391.0445861816406
+  },
+  "external-4": {
+    "placements_adaptive": 1004.8500671386719,
+    "placements_direct": 1391.0445861816406
+  },
+  "late-1": {
+    "placements_adaptive": 2137.140041977612,
+    "placements_direct": 1763.4462953091684
+  },
+  "late-2": {
+    "placements_adaptive": 1824.9513759328358,
+    "placements_direct": 1763.4462953091684
+  },
+  "late-4": {
+    "placements_adaptive": 1431.7232809168443,
+    "placements_direct": 1763.4462953091684
+  }
+}
