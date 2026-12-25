@@ -1,10 +1,14 @@
-# Which Searches Pay Off?
+# The Value of Verification Depends on the Cost of Acting
 
-## Prospective tests of the cost of deciding when to compute more
+## Section 9 · Prospective tests of verification and retry policies
 
 William Xu · Orchardum · December 24, 2026
 
-This package accompanies Section 9, Tables 10 and 11 and Figure 8 of the 37-page research edition. It includes the prospective protocol in its original archive, the experimental code, generated records, two table bodies and the coverage figure. The manuscript and third-party benchmark inputs are distributed separately. The earlier archive and program-induction studies have separate materials. No test in this package used a new language model response. No paid API, credentials or network connection are needed for the primary replay.
+This package reproduces Tables 10 and 11 and Figure 8 in Section 9. It includes the prospective protocol in its original archive, the experimental code, generated records, two table bodies and the coverage figure. The manuscript and third-party benchmark inputs are distributed separately. The earlier archive and program-induction studies have separate materials. No test in this package used a new language model response. No paid API, credentials or network connection are needed for the primary replay.
+
+### Version cited in the paper
+
+The [cited snapshot](https://github.com/Orchardum/research/tree/ea85d698d06d208198f25a5ba1369faea0df8fb2) (`paper-004-v1`) and the locked protocol use the working title *Which Searches Pay Off?* The protocol refers to the proposal in Section 8 of that draft. Section 9 of the submitted paper reports the experiments. The code, protocol, trial records and results are unchanged.
 
 ### Code license
 

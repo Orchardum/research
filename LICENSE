@@ -1,9 +1,10 @@
 Scope of the software license
 
 The MIT License below applies to the original source code for the
-Section 9 replication study of "Which Searches Pay Off?" in verify.py,
-src/*.py, src/solver.cpp and audit/*.py, including identical copies of
-that code in the protocol archive.
+Section 9 replication study of "The Value of Verification Depends on
+the Cost of Acting" in verify.py, src/*.py, src/solver.cpp and
+audit/*.py, including identical copies of that code in the protocol
+archive.
 
 The license does not cover the manuscript, protocol text, datasets,
 trial records, results, figures or third-party materials. The fonts in
