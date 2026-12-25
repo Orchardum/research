@@ -2,6 +2,16 @@
 
 Research papers, data, and reproducible analyses from [Orchardum](https://orchardum.com). Each paper has its own branch with instructions for checking the results.
 
+## The Value of Verification Depends on the Cost of Acting
+
+William Xu · December 2026
+
+[Explore the Section 9 experiments](https://github.com/Orchardum/research/tree/the-value-of-verification-depends-on-the-cost-of-acting) · [Download the cited snapshot](https://github.com/Orchardum/research/archive/ea85d698d06d208198f25a5ba1369faea0df8fb2.zip)
+
+How much of a fixed budget can an AI system spend checking answers and still afford to correct them? The replication package covers the prospective Sudoku and digit recognition tests in Section 9. The cited snapshot retains the working title *Which Searches Pay Off?*
+
+To reproduce Tables 10 and 11, extract the snapshot and run `python3 -B verify.py` with Python 3.12 and NumPy. Add `--figure` with ReportLab installed to rebuild Figure 8.
+
 ## Can a Discovery Improve the Next Improver?
 
 William Xu · December 2026 · Preprint
